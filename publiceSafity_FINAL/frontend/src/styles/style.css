@@ -1,0 +1,107 @@
+
+body{
+ margin:0;
+ min-height:100vh;
+ background:linear-gradient(135deg,#ef6c00,#ffa726);
+ font-family:Arial;
+ display:flex;
+ justify-content:center;
+ align-items:flex-start;
+ padding-top:20px;
+}
+
+.wrap{
+ max-width:500px;
+ width:100%;
+}
+
+.card{
+ background:white;
+ padding:20px;
+ margin:12px auto;
+ width:380px;
+ border-radius:12px;
+ box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+input,select{
+ width:100%;
+ padding:10px;
+ margin:8px 0;
+ box-sizing:border-box;
+ border:1px solid #ddd;
+ border-radius:4px;
+}
+
+button{
+ padding:10px 14px;
+ margin:6px 6px 6px 0;
+ background:#1976d2;
+ color:white;
+ border:none;
+ border-radius:4px;
+ cursor:pointer;
+ font-weight:600;
+}
+
+button:hover{
+ background:#1565c0;
+}
+
+.btn-secondary{
+ background:#e0e0e0;
+ color:#333;
+}
+
+/* Rectangular button variant */
+.btn-rect{
+	border-radius:2px;
+	padding:10px 14px;
+	box-shadow:none;
+}
+.btn-rect.btn-secondary{background:#e0e0e0;color:#333}
+
+.btn-secondary:hover{
+ background:#bdbdbd;
+}
+
+.card h2{
+ margin:0 0 16px 0;
+ font-size:1.3rem;
+ color:#0d47a1;
+}
+
+.card h3{
+ margin:8px 0;
+ font-size:1.1rem;
+ color:#333;
+}
+
+.card p{
+ margin:6px 0;
+ font-size:0.95rem;
+ color:#555;
+}
+
+.card img{
+ width:100%;
+ border-radius:6px;
+ margin:12px 0;
+
+
+/* thumbnail for alerts list */
+.card .card-row{
+	display:flex;
+	gap:12px;
+	align-items:flex-start;
+}
+.card .thumb{
+	width:120px;
+	height:90px;
+	object-fit:cover;
+	border-radius:6px;
+	flex:0 0 120px;
+}
+.card .details{
+	flex:1 1 auto;
+}
